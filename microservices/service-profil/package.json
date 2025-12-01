@@ -1,0 +1,16 @@
+{
+  "name": "service-profil",
+  "version": "1.0.0",
+  "description": "Microservice for user profile management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.2"
+  }
+}
